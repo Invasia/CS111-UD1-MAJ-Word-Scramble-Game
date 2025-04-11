@@ -1,7 +1,7 @@
 /********************************************
 *	AUTHORS:	<your name>
 * COLLABORATORS: <name of peer, tutor, instructor>
-*	LAST MODIFIED:	<date of last change>
+*	LAST MODIFIED:	APRIL 10 2025
 ********************************************/
 
 /********************************************
@@ -43,6 +43,10 @@ public class Main
     int wordIndex; // tracks the current word index from word list
 
     /***** INITIALIZATION SECTION *****/
+    currentWord = "";
+    guessedCorrectly = false;
+    attempt = 0;
+    wordIndex = 0;
 
     /***** INTRO SECTION *****/
     printWelcome(); // Member 3; Edit it however you want it to look/output
