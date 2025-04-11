@@ -65,7 +65,7 @@ public class Main
         currentWord = wordList[wordIndex];
         String scrambledWord = scrambleWord(currentWord);;
 
-        attemp = 0;
+        attempt = 0;
         guessedCorrectly = false;
 
       //while loop
