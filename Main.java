@@ -51,7 +51,7 @@ public class Main
     /***** INTRO SECTION *****/
     printWelcome(); // Member 3; Edit it however you want it to look/output
 
-        /***** GAME LOOP SECTION (To Be Built Later) *****/
+        /***** GAME LOOP SECTION *****/
     // for each word in the wordList:
     //     scramble the word
     //     show it to the user
@@ -60,32 +60,53 @@ public class Main
     //     else: print “Try again!”
     // end loop
     // print goodbye message
-      //for loop
-    for (wordIndex = 0; wordIndex < wordList.length; word Index++) {
-        currentWord = wordList[wordIndex];
-        String scrambledWord = scrambleWord(currentWord);;
-
-        attempt = 0;
-        guessedCorrectly = false;
+    
+    //for loop
+    for (wordIndex = 0; wordIndex < wordList.length; word Index++) 
+    {
+      currentWord = wordList[wordIndex];
+      String scrambledWord = scrambleWord(currentWord);;
+      
+      attempt = 0;
+      guessedCorrectly = false;
 
       //while loop
-      While (!gussedCorrectly && attempt < MAX_ATTEMPTS) {
+      while (!gussedCorrectly && attempt < MAX_ATTEMPTS)
+      {
         System.out.println("Scrambled Word: " + scrambledWord);
         String userGuess = UtilityBelt.getInput();
       }
     }
-        // (You will fill this in during Day 2 or 3)
 
     /***** INPUT SECTION *****/
 
     /***** PROCESSING SECTION *****/
+    if (userGuess.equalsIgnoreCase(currentWord))
+    {
+      System.out.println("Correct! 🎉");
+      guessedCorrectly = true;  // Stop the loop for the current word
+    }
+    else
+    {
+      attempt++;  // Increment the attempt count
+      if (attempt < MAX_ATTEMPTS)
+      {
+        System.out.println("Try again! You have " + (MAX_ATTEMPTS - attempt) + " attempts left.");
+      } 
+      else 
+      {
+        System.out.println("Sorry, you've run out of attempts! The word was: " + currentWord);
+      }
+    }
+  }
+}
 
     /***** OUTPUT SECTION *****/
     
-  }
+  
   /***** STATIC METHODS *****/
   // Member 3: Game welcome message; Edit it however you want it to look/output
-     public static void printWelcome()
+  public static void printWelcome()
   {
       System.out.println("===========================================");
       System.out.println("     🎉 Welcome to the Word Scramble! 🎉     ");
@@ -118,3 +139,4 @@ public class Main
     }
 
   }
+}
