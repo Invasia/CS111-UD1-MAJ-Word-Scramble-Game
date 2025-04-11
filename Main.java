@@ -51,7 +51,7 @@ public class Main
     /***** INTRO SECTION *****/
     printWelcome(); // Member 3; Edit it however you want it to look/output
 
-        /***** GAME LOOP SECTION *****/
+    /***** GAME LOOP SECTION (our added section) *****/
     // for each word in the wordList:
     //     scramble the word
     //     show it to the user
@@ -62,7 +62,7 @@ public class Main
     // print goodbye message
     
     //for loop
-    for (wordIndex = 0; wordIndex < wordList.length; word Index++) 
+    for (wordIndex = 0; wordIndex < wordList.length; wordIndex++) 
     {
       currentWord = wordList[wordIndex];
       String scrambledWord = scrambleWord(currentWord);;
@@ -71,14 +71,15 @@ public class Main
       guessedCorrectly = false;
 
       //while loop
-      while (!gussedCorrectly && attempt < MAX_ATTEMPTS)
+      while (!guessedCorrectly && attempt < MAX_ATTEMPTS)
       {
         System.out.println("Scrambled Word: " + scrambledWord);
-        String userGuess = UtilityBelt.getInput();
+        System.out.println("Guess the word:");
       }
     }
 
     /***** INPUT SECTION *****/
+    String userGuess = UtilityBelt.getInput();
 
     /***** PROCESSING SECTION *****/
     if (userGuess.equalsIgnoreCase(currentWord))
@@ -91,7 +92,7 @@ public class Main
       attempt++;  // Increment the attempt count
       if (attempt < MAX_ATTEMPTS)
       {
-        System.out.println("Try again! You have " + (MAX_ATTEMPTS - attempt) + " attempts left.");
+        System.out.println("Incorrect! Try again. You have " + (MAX_ATTEMPTS - attempt) + " attempts left.");
       } 
       else 
       {
@@ -102,6 +103,19 @@ public class Main
 }
 
     /***** OUTPUT SECTION *****/
+    if (guessedCorrectly)
+    {
+      System.out.println("Well done! You've solved the word!");
+    } 
+    else 
+    {
+      System.out.println("Nice try, but not quite! The word was: " + currentWord);
+    }
+
+  // Add a little spacing before moving to the next word or finishing the game
+  System.out.println("\n--------------------------------------\n");
+
+System.out.println("Thanks for playing the Word Scramble Game! 🎉");
     
   
   /***** STATIC METHODS *****/
