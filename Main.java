@@ -5,7 +5,7 @@
 ********************************************/
 
 /********************************************
-*	<TITLE OF PROGRAM>
+*	Word Scramble Game
 *********************************************
 *	PROGRAM DESCRIPTION:
 *	<1-2 sentences describing overall program>
@@ -23,7 +23,7 @@
 
 // <IMPORTS GO HERE - Not used for UD1>
 
-public class WordScrambleGame 
+public class Main 
 {
 
   /***** CONSTANT SECTION *****/
@@ -80,16 +80,17 @@ public class WordScrambleGame
         // Swap letters randomly using a loop
         for (int i = 0; i < letters.length; i++)
         {
-            int j = (int)(Math.random() * letters.length);
+            int randomIndex = (int)(Math.random() * letters.length);
 
             // Swap letters[i] and letters[j]
             char temp = letters[i];
-            letters[i] = letters[j];
-            letters[j] = temp;
+            letters[i] = letters[randomIndex];
+            letters[randomIndex] = temp;
         }
 
         // Return new scrambled word
         return new String(letters);
 
+    }
 
-}
+  }
