@@ -75,8 +75,6 @@ public class Main
       {
         System.out.println("Scrambled Word: " + scrambledWord);
         System.out.println("Guess the word:");
-      }
-    }
 
     /***** INPUT SECTION *****/
     String userGuess = UtilityBelt.getInput();
@@ -84,8 +82,8 @@ public class Main
     /***** PROCESSING SECTION *****/
     if (userGuess.equalsIgnoreCase(currentWord))
     {
+      guessedCorrectly = true; // Stop the loop for the current word
       System.out.println("Correct! 🎉");
-      guessedCorrectly = true;  // Stop the loop for the current word
     }
     else
     {
@@ -100,7 +98,6 @@ public class Main
       }
     }
   }
-}
 
     /***** OUTPUT SECTION *****/
     if (guessedCorrectly)
@@ -113,13 +110,14 @@ public class Main
     }
 
   // Add a little spacing before moving to the next word or finishing the game
-  System.out.println("\n--------------------------------------\n");
-
-System.out.println("Thanks for playing the Word Scramble Game! 🎉");
+    System.out.println("\n--------------------------------------\n");
+    }
+    
+    System.out.println("Thanks for playing the Word Scramble Game! 🎉");
+  }
     
   
   /***** STATIC METHODS *****/
-  // Member 3: Game welcome message; Edit it however you want it to look/output
   public static void printWelcome()
   {
       System.out.println("===========================================");
@@ -130,7 +128,7 @@ System.out.println("Thanks for playing the Word Scramble Game! 🎉");
       System.out.println("Type your guess and press Enter.");
       System.out.println("Good luck, word master!\n");
   }
-    // Member 2: Scramble a word and return the scrambled version
+
     public static String scrambleWord(String originalWord)
     {
         // Convert to char array
@@ -151,6 +149,4 @@ System.out.println("Thanks for playing the Word Scramble Game! 🎉");
         return new String(letters);
 
     }
-
-  }
 }
