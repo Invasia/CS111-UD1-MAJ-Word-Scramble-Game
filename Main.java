@@ -48,12 +48,14 @@ public class Main
     printWelcome(); // Member 3; Edit it however you want it to look/output
 
         /***** GAME LOOP SECTION (To Be Built Later) *****/
-        // Pseudocode placeholder:
-        // for each word in the wordList
-        //   scramble the word
-        //   ask user to guess
-        //   check guess with if-statement
-        //   repeat if wrong (up to MAX_ATTEMPTS)
+    // for each word in the wordList:
+    //     scramble the word
+    //     show it to the user
+    //     allow the user to guess (loop until correct or max attempts)
+    //     if correct: print “Correct!”
+    //     else: print “Try again!”
+    // end loop
+    // print goodbye message
 
         // (You will fill this in during Day 2 or 3)
 
@@ -66,15 +68,16 @@ public class Main
   }
   /***** STATIC METHODS *****/
   // Member 3: Game welcome message; Edit it however you want it to look/output
-    public static void printWelcome()
-    {
-        System.out.println("=======================================");
-        System.out.println("     Welcome to the Word Scramble!     ");
-        System.out.println("Guess the original word from a scramble.");
-        System.out.println("You’ll get " + MAX_ATTEMPTS + " tries!");
-        System.out.println("=======================================\n");
-    }
-
+     public static void printWelcome()
+  {
+      System.out.println("===========================================");
+      System.out.println("     🎉 Welcome to the Word Scramble! 🎉     ");
+      System.out.println("===========================================");
+      System.out.println("Unscramble the jumbled word to win!");
+      System.out.println("You’ll have " + MAX_ATTEMPTS + " chances per word.");
+      System.out.println("Type your guess and press Enter.");
+      System.out.println("Good luck, word master!\n");
+  }
     // Member 2: Scramble a word and return the scrambled version
     public static String scrambleWord(String originalWord)
     {
