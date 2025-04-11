@@ -23,10 +23,16 @@
 
 // <IMPORTS GO HERE - Not used for UD1>
 
-public class Main 
+public class WordScrambleGame 
 {
 
   /***** CONSTANT SECTION *****/
+  public static final int MAX_ATTEMPTS = 3;
+
+  // Member 1: WORD LIST (Member 1 replace words or add more words, you or we can decide)
+    public static String[] wordList = {
+        "java", "method", "array", "loop", "string"
+    };
 
   public static void main(String[] args)
   {
@@ -35,6 +41,17 @@ public class Main
     /***** INITIALIZATION SECTION *****/
 
     /***** INTRO SECTION *****/
+    printWelcome(); // Member 3; Edit it however you want it to look/output
+
+        /***** GAME LOOP SECTION (To Be Built Later) *****/
+        // Pseudocode placeholder:
+        // for each word in the wordList
+        //   scramble the word
+        //   ask user to guess
+        //   check guess with if-statement
+        //   repeat if wrong (up to MAX_ATTEMPTS)
+
+        // (You will fill this in during Day 2 or 3)
 
     /***** INPUT SECTION *****/
 
@@ -44,4 +61,35 @@ public class Main
     
   }
   /***** STATIC METHODS *****/
+  // Member 3: Game welcome message; Edit it however you want it to look/output
+    public static void printWelcome()
+    {
+        System.out.println("=======================================");
+        System.out.println("     Welcome to the Word Scramble!     ");
+        System.out.println("Guess the original word from a scramble.");
+        System.out.println("You’ll get " + MAX_ATTEMPTS + " tries!");
+        System.out.println("=======================================\n");
+    }
+
+    // Member 2: Scramble a word and return the scrambled version
+    public static String scrambleWord(String originalWord)
+    {
+        // Convert to char array
+        char[] letters = originalWord.toCharArray();
+
+        // Swap letters randomly using a loop
+        for (int i = 0; i < letters.length; i++)
+        {
+            int j = (int)(Math.random() * letters.length);
+
+            // Swap letters[i] and letters[j]
+            char temp = letters[i];
+            letters[i] = letters[j];
+            letters[j] = temp;
+        }
+
+        // Return new scrambled word
+        return new String(letters);
+
+
 }
