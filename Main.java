@@ -37,6 +37,10 @@ public class Main
   public static void main(String[] args)
   {
     /***** DECLARATION SECTION *****/
+    String currentWord; // shows the current word being scrambled 
+    boolean guessedCorrectly; // to track if the guess was correct
+    int attempt; // counts the number of attempts made
+    int wordIndex; // tracks the current word index from word list
 
     /***** INITIALIZATION SECTION *****/
 
