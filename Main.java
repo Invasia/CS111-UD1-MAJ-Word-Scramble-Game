@@ -77,7 +77,7 @@ public class Main
         System.out.println("Guess the word:");
 
     /***** INPUT SECTION *****/
-    String userGuess = UtilityBelt.readString("Enter yout guess: ", 1, currentWord.length());
+    String userGuess = UtilityBelt.readString("Enter your guess: ", 1, currentWord.length());
     
     /***** PROCESSING SECTION *****/
     if (userGuess.equalsIgnoreCase(currentWord))
