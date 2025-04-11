@@ -60,7 +60,20 @@ public class Main
     //     else: print “Try again!”
     // end loop
     // print goodbye message
+      //for loop
+    for (wordIndex = 0; wordIndex < wordList.length; word Index++) {
+        currentWord = wordList[wordIndex];
+        String scrambledWord = scrambleWord(currentWord);;
 
+        attemp = 0;
+        guessedCorrectly = false;
+
+      //while loop
+      While (!gussedCorrectly && attempt < MAX_ATTEMPTS) {
+        System.out.println("Scrambled Word: " + scrambledWord);
+        String userGuess = UtilityBelt.getInput();
+      }
+    }
         // (You will fill this in during Day 2 or 3)
 
     /***** INPUT SECTION *****/
