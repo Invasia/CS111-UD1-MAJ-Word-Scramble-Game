@@ -8,7 +8,10 @@
 *	Word Scramble Game
 *********************************************
 *	PROGRAM DESCRIPTION:
-*	<1-2 sentences describing overall program>
+*	This project is a word scramble game where the user must guess the correct
+* word from a jumbled version. This game uses an array, a loop, and conditionals
+* to handle the gameplay(user input), track attempts, and provide interactive feedback 
+* after each guess.
 *********************************************
 *	ALGORITHM:
 * 1. DECLARE variables: currentWord, guessedCorrectly, attempt, wordIndex
@@ -28,11 +31,13 @@
 * 6. OUTPUT final score
 *********************************************
 *	STATIC METHODS:
-* <UML style list of static methods>
+* + main(args : String[]) : void
+* + printWelcome() : void
+* + scrambleWord(originalWord : String) : String
 *********************************************
 *	ALL IMPORTED PACKAGES NEEDED AND PURPOSE:
  *	Not used for UD1
-*	<ex: Scanner= used for console input>
+*	java.util.Scanner - used in Utility.Belt for collecting users input
 *********************************************/
 
 // <IMPORTS GO HERE - Not used for UD1>
@@ -43,7 +48,6 @@ public class Main
   /***** CONSTANT SECTION *****/
   public static final int MAX_ATTEMPTS = 3;
 
-  // Member 1: WORD LIST (Member 1 replace words or add more words, you or we can decide)
     public static String[] wordList = {
         "java", "method", "array", "loop", "string"
     };
@@ -65,7 +69,7 @@ public class Main
     score = 0;
 
     /***** INTRO SECTION *****/
-    printWelcome(); // Member 3; Edit it however you want it to look/output
+    printWelcome();
 
     /***** GAME LOOP SECTION (our added section) *****/
     /**
@@ -92,7 +96,6 @@ public class Main
      * OUTPUT "Thanks for playing!" message
      */
     
-    //for loop
     for (wordIndex = 0; wordIndex < wordList.length; wordIndex++) 
     {
       currentWord = wordList[wordIndex];
@@ -101,7 +104,6 @@ public class Main
       attempt = 0;
       guessedCorrectly = false;
 
-      //while loop
       while (!guessedCorrectly && attempt < MAX_ATTEMPTS)
       {
         System.out.println("Scrambled Word: " + scrambledWord.toUpperCase());
