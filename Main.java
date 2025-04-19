@@ -65,7 +65,7 @@ public class Main
     for (wordIndex = 0; wordIndex < wordList.length; wordIndex++) 
     {
       currentWord = wordList[wordIndex];
-      String scrambledWord = scrambleWord(currentWord);;
+      String scrambledWord = scrambleWord(currentWord);
       
       attempt = 0;
       guessedCorrectly = false;
@@ -73,8 +73,8 @@ public class Main
       //while loop
       while (!guessedCorrectly && attempt < MAX_ATTEMPTS)
       {
-        System.out.println("Scrambled Word: " + scrambledWord);
-        System.out.println("Guess the word:");
+        System.out.println("Scrambled Word: " + scrambledWord.toUpperCase());
+        System.out.println("Guess the word");
 
     /***** INPUT SECTION *****/
     String userGuess = UtilityBelt.readString("Enter your guess: ", 1, currentWord.length());
