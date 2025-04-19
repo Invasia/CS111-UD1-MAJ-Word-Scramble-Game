@@ -1,4 +1,4 @@
-# Unit 1 Programming Project #
+# Unit 2 Programming Project #
 
 ## Program Overview: ##
 The Word Scramble Game challenges users to unscramble a series of jumbled words drawn from a predefined list. Each word is scrambled randomly, and the player has a limited number of attempts to guess the correct word before moving on to the next one.
@@ -40,5 +40,5 @@ The Word Scramble Game challenges users to unscramble a series of jumbled words 
 
 ## Resources: ##
 - **From class:**
-  - OLI Modules 1-8
-  - Labs 10-13
+  - OLI Modules 1-10
+  - Labs 10-15
