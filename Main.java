@@ -118,6 +118,8 @@ public class Main
     
   
   /***** STATIC METHODS *****/
+  /** Prints the welcome message for the Word Scramble game. 
+  *   Displays rules and the number of attempts allowed. */
   public static void printWelcome()
   {
       System.out.println("===========================================");
@@ -126,7 +128,7 @@ public class Main
       System.out.println("Unscramble the jumbled word to win!");
       System.out.println("You’ll have " + MAX_ATTEMPTS + " chances per word.");
       System.out.println("Type your guess and press Enter.");
-      System.out.println("Good luck, word master!\n");
+      System.out.println("Good luck!\n");
   }
      /** Randomly scrambles the letters of a given word.
      * 
