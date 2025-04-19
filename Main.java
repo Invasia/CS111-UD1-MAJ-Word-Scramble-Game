@@ -1,7 +1,7 @@
 /********************************************
-*	AUTHORS:	<your name>
-* COLLABORATORS: <name of peer, tutor, instructor>
-*	LAST MODIFIED:	APRIL 10 2025
+*	AUTHORS:	Mya Baxter, Alex Anderson, Janelle Yambao
+* COLLABORATORS: N/A
+*	LAST MODIFIED:	APRIL 18 2025
 ********************************************/
 
 /********************************************
@@ -11,7 +11,21 @@
 *	<1-2 sentences describing overall program>
 *********************************************
 *	ALGORITHM:
-*	<Pseudocode here>
+* 1. DECLARE variables: currentWord, guessedCorrectly, attempt, wordIndex
+* 2. INITIALIZE variables as needed
+* 3. OUTPUT welcome message
+* 4. FOR each word in wordList
+*   a. SCRAMBLE the word
+*   b. RESET attempt and guessedCorrectly
+*   c. WHILE not guessedCorrectly AND attempt < MAX_ATTEMPTS
+*     i.   OUTPUT scrambled word
+*     ii.  GET user guess
+*     iii. IF guess is correct, SET guessedCorrectly = true
+*          ELSE increment attempt and display message
+*   d. OUTPUT result message
+*   e. ADD spacing line
+* 5. OUTPUT goodbye message
+* 6. OUTPUT final score
 *********************************************
 *	STATIC METHODS:
 * <UML style list of static methods>
@@ -54,14 +68,29 @@ public class Main
     printWelcome(); // Member 3; Edit it however you want it to look/output
 
     /***** GAME LOOP SECTION (our added section) *****/
-    // for each word in the wordList:
-    //     scramble the word
-    //     show it to the user
-    //     allow the user to guess (loop until correct or max attempts)
-    //     if correct: print “Correct!”
-    //     else: print “Try again!”
-    // end loop
-    // print goodbye message
+    /**
+     * FOR each word in wordList
+     *  SET attempt = 0, guessCorrectly = false
+     *  SCRAMBLE the word
+     * 
+     *  WHILE not guessedCorrectly AND attempt < MAX_ATTEMPTS
+     *    OUTPUT scrambled word
+     *    INPUT user guess
+     * 
+     *    IF guess is correct THEN
+     *      SET guessedCorrectly = true
+     *    ELSE
+     *      INCREMENT attempt
+     *      IF out of attempts THEN
+     *        OUTPUT correct word
+     *  END WHILE
+     * 
+     *  OUTPUT result message
+     *  OUTPUT spacing line
+     * END FOR
+     * 
+     * OUTPUT "Thanks for playing!" message
+     */
     
     //for loop
     for (wordIndex = 0; wordIndex < wordList.length; wordIndex++) 
