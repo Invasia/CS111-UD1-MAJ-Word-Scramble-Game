@@ -41,12 +41,14 @@ public class Main
     boolean guessedCorrectly; // to track if the guess was correct
     int attempt; // counts the number of attempts made
     int wordIndex; // tracks the current word index from word list
+    int score; // tracks the number of correct answers 
 
     /***** INITIALIZATION SECTION *****/
     currentWord = "";
     guessedCorrectly = false;
     attempt = 0;
     wordIndex = 0;
+    score = 0;
 
     /***** INTRO SECTION *****/
     printWelcome(); // Member 3; Edit it however you want it to look/output
@@ -84,6 +86,7 @@ public class Main
     {
       guessedCorrectly = true; // Stop the loop for the current word
       System.out.println("Correct! 🎉");
+      score++;
     }
     else
     {
@@ -114,6 +117,8 @@ public class Main
     }
     
     System.out.println("Thanks for playing the Word Scramble Game! 🎉");
+    System.out.println("You got " + score + " out of " + wordList.length + " correct!");
+    
   }
     
   
