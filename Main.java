@@ -49,7 +49,7 @@ public class Main
   public static final int MAX_ATTEMPTS = 3;
 
     public static String[] wordList = {
-        "java", "method", "array", "loop", "string"
+        "java", "method", "array", "loop", "string" , "computer" , "system"
     };
 
   public static void main(String[] args)
