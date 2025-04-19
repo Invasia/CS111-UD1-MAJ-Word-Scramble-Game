@@ -128,7 +128,10 @@ public class Main
       System.out.println("Type your guess and press Enter.");
       System.out.println("Good luck, word master!\n");
   }
-
+     /** Randomly scrambles the letters of a given word.
+     * 
+     *  @param originalWord the word to be scrambled
+     *  @return a new string with the letters shuffled  */
     public static String scrambleWord(String originalWord)
     {
         // Convert to char array
