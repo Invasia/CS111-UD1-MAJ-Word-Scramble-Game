@@ -1,7 +1,7 @@
 /********************************************
-*	AUTHORS:	Mya Baxter, Alex Anderson, Janelle Yambao
+*	AUTHORS: Mya Baxter, Alex Anderson, Janelle Yambao
 * COLLABORATORS: N/A
-*	LAST MODIFIED:	APRIL 18 2025
+*	LAST MODIFIED:	APRIL 19 2025
 ********************************************/
 
 /********************************************
@@ -48,9 +48,7 @@ public class Main
   /***** CONSTANT SECTION *****/
   public static final int MAX_ATTEMPTS = 3;
 
-    public static String[] wordList = {
-        "java", "method", "array", "loop", "string" , "computer" , "system"
-    };
+    public static String[] wordList = {"java", "method", "array", "loop", "string", "computer", "system"};
 
   public static void main(String[] args)
   {
@@ -73,27 +71,27 @@ public class Main
 
     /***** GAME LOOP SECTION (our added section) *****/
     /**
-     * FOR each word in wordList
-     *  SET attempt = 0, guessCorrectly = false
-     *  SCRAMBLE the word
+     *  FOR each word in wordList
+     *    SET attempt = 0, guessCorrectly = false
+     *    SCRAMBLE the word
      * 
-     *  WHILE not guessedCorrectly AND attempt < MAX_ATTEMPTS
-     *    OUTPUT scrambled word
-     *    INPUT user guess
+     *    WHILE not guessedCorrectly AND attempt < MAX_ATTEMPTS
+     *      OUTPUT scrambled word
+     *      INPUT user guess
      * 
-     *    IF guess is correct THEN
-     *      SET guessedCorrectly = true
-     *    ELSE
-     *      INCREMENT attempt
-     *      IF out of attempts THEN
-     *        OUTPUT correct word
-     *  END WHILE
+     *      IF guess is correct THEN
+     *        SET guessedCorrectly = true
+     *      ELSE
+     *        INCREMENT attempt
+     *        IF out of attempts THEN
+     *          OUTPUT correct word
+     *    END WHILE
      * 
-     *  OUTPUT result message
-     *  OUTPUT spacing line
-     * END FOR
+     *    OUTPUT result message
+     *    OUTPUT spacing line
+     *  END FOR
      * 
-     * OUTPUT "Thanks for playing!" message
+     *  OUTPUT "Thanks for playing!" message
      */
     
     for (wordIndex = 0; wordIndex < wordList.length; wordIndex++) 
@@ -159,7 +157,7 @@ public class Main
   public static void printWelcome()
   {
       System.out.println("===========================================");
-      System.out.println("     🎉 Welcome to the Word Scramble! 🎉     ");
+      System.out.println("    🎉 Welcome to the Word Scramble! 🎉    ");
       System.out.println("===========================================");
       System.out.println("Unscramble the jumbled word to win!");
       System.out.println("You’ll have " + MAX_ATTEMPTS + " chances per word.");
@@ -169,7 +167,7 @@ public class Main
      /** Randomly scrambles the letters of a given word.
      * 
      *  @param originalWord the word to be scrambled
-     *  @return a new string with the letters shuffled  */
+     *  @return a new string with the letters shuffled */
     public static String scrambleWord(String originalWord)
     {
         // Convert to char array
