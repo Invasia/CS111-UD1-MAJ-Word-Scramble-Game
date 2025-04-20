@@ -3,7 +3,7 @@
 ## Team Members
 - **Mya** created the word list array and handled the declaration of key game variables. She also wrote the program description, added JavaDoc for the `printWelcome()` method, and updated the UML-style method list
 - **Janelle** developed the scrambleWord method and initialized important game variables. She also rewrote the game loop pseudocode and contributed the main algorithm pseudocode for the top of the file
-- **Alex**: wrote the `scrambleWord()` method and implemented the for loop and nested while loop for the gameplay. He also added the boolean conditions for checking guesses, documented the `scrambleWord()` method, and updated the README.
+- **Alex** wrote the `scrambleWord()` method and implemented the for loop and nested while loop for the gameplay. He also added the boolean conditions for checking guesses, documented the `scrambleWord()` method, and updated the README.
 ## Program Overview: ##
 The Word Scramble Game challenges users to unscramble a series of jumbled words drawn from a predefined list. Each word is scrambled randomly, and the player has a limited number of attempts to guess the correct word before moving on to the next one.
 
@@ -25,10 +25,10 @@ The Word Scramble Game challenges users to unscramble a series of jumbled words 
 3. **Conclusion:** After all words have been attempted, print “Thanks for playing the Word Scramble Game! 🎉”.
 
 ## Key Algorithms: ##
-- **Shuffle Algorithm:** Converts the original word to a `char` array and swaps each character with one at a random index (`Math.random()`).
-- **Welcome Display:** Prints a centered banner and instructions, leveraging `System.out.printf` in `printWelcome()`.
+- **Shuffle Algorithm:** Shuffles each word by turning it into a char array and swapping letters using random indexes with `Math.random()`
+- **Welcome Display:** `printWelcome()` method displays the game intro using simple `System.out.println()` statements.
 - **Input Loop:** Uses a `while` loop controlled by a boolean flag and `MAX_ATTEMPTS` to manage guess attempts.
-- **Validation:** Delegates input error checking to the UtilityBelt’s `readString` method to ensure non‑empty, length‑bounded guesses.
+- **Validation:** Uses `UtilityBelt.readString()` to make sure the user enters a guess that isn’t empty and is the right length.
 
 ## How To Use: ##
 1. **Clone the repository.**
