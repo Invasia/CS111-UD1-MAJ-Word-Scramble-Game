@@ -1,10 +1,9 @@
 # Unit 2 Programming Project #
 
 ## Team Members
-- **Mya**: Created String array word list; Handled declaration section; Created JavaDoc for `printWelcome()`; Edited program description; Edited static methods UML list.
-- **Janelle**: Drafted a method outline to scramble a word; Edited initialization section; Edited game loop's pseudocode; Edited algorithm documentation.
-- **Alex**: Wrote game intro method and basic loop pseudocode; Wrote the start of the `for` loop and `while` loop (nested inside the `for` loop); Created JavaDoc for `scrambleWord()`; Wrote README.
-
+- **Mya** created the word list array and handled the declaration of key game variables. She also wrote the program description, added JavaDoc for the `printWelcome()` method, and updated the UML-style method list
+- **Janelle** developed the scrambleWord method and initialized important game variables. She also rewrote the game loop pseudocode and contributed the main algorithm pseudocode for the top of the file
+- **Alex**: wrote the `scrambleWord()` method and implemented the for loop and nested while loop for the gameplay. He also added the boolean conditions for checking guesses, documented the `scrambleWord()` method, and updated the README.
 ## Program Overview: ##
 The Word Scramble Game challenges users to unscramble a series of jumbled words drawn from a predefined list. Each word is scrambled randomly, and the player has a limited number of attempts to guess the correct word before moving on to the next one.
 
